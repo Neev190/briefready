@@ -1,0 +1,20 @@
+{
+  "_comment": "Expected output for logo-and-brand.txt. Hand-reviewed 2026-12-11 (Phase 7).",
+  "findings": [
+    { "label": "confirmed", "category": "deliverable", "decision_type_id": "deliverable", "quote": "looking for a logo", "flag": null },
+    { "label": "confirmed", "category": "scope_quantity", "decision_type_id": "size", "quote": "two concepts", "flag": null },
+    { "label": "confirmed", "category": "date", "decision_type_id": "deadline", "quote": "by end of April", "flag": null },
+    { "label": "confirmed", "category": "budget", "decision_type_id": "budget", "quote": "$1,200", "flag": null },
+    { "label": "confirmed", "category": "budget", "decision_type_id": "budget", "quote": "Budget of $1,200", "flag": null },
+    { "label": "confirmed", "category": "feature", "decision_type_id": "revisions", "quote": "Two rounds of revisions", "flag": null },
+    { "label": "confirmed", "category": "feature", "decision_type_id": "design_direction", "quote": "brand identity", "flag": null },
+    { "label": "confirmed", "category": "feature", "decision_type_id": "design_direction", "quote": "brand colours", "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "features", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "content_owner", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "technology", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "hosting", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "definition_of_done", "quote": null, "flag": null }
+  ],
+  "droppedCount": 0,
+  "truncatedAt": null
+}

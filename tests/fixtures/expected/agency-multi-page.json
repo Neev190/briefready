@@ -1,0 +1,22 @@
+{
+  "_comment": "Expected output for agency-multi-page.txt. Hand-reviewed 2026-12-11 (Phase 7). Deliverable and size share a hedged sentence, so both stay Unclear.",
+  "findings": [
+    { "label": "unclear", "category": "deliverable", "decision_type_id": "deliverable", "quote": "Build a website", "flag": "hedged" },
+    { "label": "confirmed", "category": "feature", "decision_type_id": "features", "quote": "contact form", "flag": null },
+    { "label": "confirmed", "category": "feature", "decision_type_id": "features", "quote": "photo gallery", "flag": null },
+    { "label": "confirmed", "category": "feature", "decision_type_id": "features", "quote": "blog section", "flag": null },
+    { "label": "unclear", "category": "scope_quantity", "decision_type_id": "size", "quote": "12 pages", "flag": "hedged" },
+    { "label": "unclear", "category": "scope_quantity", "decision_type_id": "size", "quote": "about 12 pages", "flag": null },
+    { "label": "confirmed", "category": "date", "decision_type_id": "deadline", "quote": "by 30 November", "flag": null },
+    { "label": "confirmed", "category": "budget", "decision_type_id": "budget", "quote": "£6,000", "flag": null },
+    { "label": "confirmed", "category": "responsibility", "decision_type_id": "content_owner", "quote": "We will provide the content", "flag": null },
+    { "label": "confirmed", "category": "technology_constraint", "decision_type_id": "technology", "quote": "Squarespace", "flag": null },
+    { "label": "confirmed", "category": "technology_constraint", "decision_type_id": "hosting", "quote": "hosted on our existing hosting", "flag": null },
+    { "label": "confirmed", "category": "feature", "decision_type_id": "revisions", "quote": "One round of revisions", "flag": null },
+    { "label": "confirmed", "category": "feature", "decision_type_id": "definition_of_done", "quote": "when the site is live", "flag": null },
+    { "label": "confirmed", "category": "feature", "decision_type_id": "definition_of_done", "quote": "site is live", "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "design_direction", "quote": null, "flag": null }
+  ],
+  "droppedCount": 0,
+  "truncatedAt": null
+}

@@ -1,0 +1,19 @@
+{
+  "_comment": "Expected output for long-truncated.txt. Hand-reviewed 2026-12-11 (Phase 7). 8,832-character request — only the first 8,000 reviewed; filler after the header yields no findings.",
+  "findings": [
+    { "label": "confirmed", "category": "deliverable", "decision_type_id": "deliverable", "quote": "need a website", "flag": null },
+    { "label": "confirmed", "category": "feature", "decision_type_id": "features", "quote": "contact form", "flag": null },
+    { "label": "confirmed", "category": "date", "decision_type_id": "deadline", "quote": "by end of January", "flag": null },
+    { "label": "confirmed", "category": "budget", "decision_type_id": "budget", "quote": "£2,400", "flag": null },
+    { "label": "confirmed", "category": "budget", "decision_type_id": "budget", "quote": "Budget is £2,400", "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "size", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "content_owner", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "design_direction", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "technology", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "hosting", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "revisions", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "definition_of_done", "quote": null, "flag": null }
+  ],
+  "droppedCount": 0,
+  "truncatedAt": 8000
+}

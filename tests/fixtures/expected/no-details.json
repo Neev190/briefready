@@ -1,0 +1,18 @@
+{
+  "_comment": "Expected output for no-details.txt. Hand-reviewed 2026-12-11 (Phase 7 refresh): polite availability email — all 11 decisions Missing; quantifier vague words no longer create noise findings.",
+  "findings": [
+    { "label": "missing", "category": null, "decision_type_id": "deliverable", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "size", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "features", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "deadline", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "budget", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "content_owner", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "design_direction", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "technology", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "hosting", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "revisions", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "definition_of_done", "quote": null, "flag": null }
+  ],
+  "droppedCount": 0,
+  "truncatedAt": null
+}

@@ -1,0 +1,22 @@
+{
+  "_comment": "Expected output for app-react-native.txt. Hand-reviewed 2026-12-11 (Phase 7).",
+  "findings": [
+    { "label": "confirmed", "category": "deliverable", "decision_type_id": "deliverable", "quote": "build a mobile app", "flag": null },
+    { "label": "confirmed", "category": "feature", "decision_type_id": "features", "quote": "online booking", "flag": null },
+    { "label": "confirmed", "category": "feature", "decision_type_id": "features", "quote": "user accounts", "flag": null },
+    { "label": "confirmed", "category": "feature", "decision_type_id": "features", "quote": "push notifications", "flag": null },
+    { "label": "unclear", "category": "scope_quantity", "decision_type_id": "size", "quote": "8 screens", "flag": "hedged" },
+    { "label": "unclear", "category": "scope_quantity", "decision_type_id": "size", "quote": "Around 8 screens", "flag": null },
+    { "label": "confirmed", "category": "date", "decision_type_id": "deadline", "quote": "by end of August", "flag": null },
+    { "label": "confirmed", "category": "budget", "decision_type_id": "budget", "quote": "$4,500", "flag": null },
+    { "label": "confirmed", "category": "budget", "decision_type_id": "budget", "quote": "budget is $4,500", "flag": null },
+    { "label": "confirmed", "category": "responsibility", "decision_type_id": "content_owner", "quote": "We will provide all the content", "flag": null },
+    { "label": "confirmed", "category": "technology_constraint", "decision_type_id": "technology", "quote": "React Native", "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "design_direction", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "hosting", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "revisions", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "definition_of_done", "quote": null, "flag": null }
+  ],
+  "droppedCount": 0,
+  "truncatedAt": null
+}

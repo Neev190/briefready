@@ -1,0 +1,23 @@
+{
+  "_comment": "Expected output for detailed-full-request.txt. Hand-reviewed 2026-12-11 (Phase 7). All 11 decisions covered — zero Missing findings.",
+  "findings": [
+    { "label": "confirmed", "category": "deliverable", "decision_type_id": "deliverable", "quote": "build a website", "flag": null },
+    { "label": "confirmed", "category": "feature", "decision_type_id": "features", "quote": "contact form", "flag": null },
+    { "label": "confirmed", "category": "scope_quantity", "decision_type_id": "size", "quote": "6 pages", "flag": null },
+    { "label": "confirmed", "category": "date", "decision_type_id": "deadline", "quote": "by 15 September", "flag": null },
+    { "label": "confirmed", "category": "date", "decision_type_id": "deadline", "quote": "September 2027", "flag": null },
+    { "label": "confirmed", "category": "budget", "decision_type_id": "budget", "quote": "£2,500", "flag": null },
+    { "label": "confirmed", "category": "budget", "decision_type_id": "budget", "quote": "Budget is £2,500", "flag": null },
+    { "label": "confirmed", "category": "responsibility", "decision_type_id": "content_owner", "quote": "We will provide the copy", "flag": null },
+    { "label": "confirmed", "category": "technology_constraint", "decision_type_id": "technology", "quote": "WordPress", "flag": null },
+    { "label": "confirmed", "category": "technology_constraint", "decision_type_id": "hosting", "quote": "hosted on our VPS", "flag": null },
+    { "label": "confirmed", "category": "feature", "decision_type_id": "revisions", "quote": "Two rounds of revisions", "flag": null },
+    { "label": "confirmed", "category": "feature", "decision_type_id": "definition_of_done", "quote": "when the site is live", "flag": null },
+    { "label": "confirmed", "category": "feature", "decision_type_id": "definition_of_done", "quote": "site is live", "flag": null },
+    { "label": "confirmed", "category": "feature", "decision_type_id": "definition_of_done", "quote": "project is done when", "flag": null },
+    { "label": "confirmed", "category": "feature", "decision_type_id": "design_direction", "quote": "brand guidelines", "flag": null },
+    { "label": "confirmed", "category": "feature", "decision_type_id": "design_direction", "quote": "use our existing fonts", "flag": null }
+  ],
+  "droppedCount": 0,
+  "truncatedAt": null
+}

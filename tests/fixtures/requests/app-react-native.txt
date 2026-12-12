@@ -1,0 +1,1 @@
+We want you to build a mobile app for our gym members. It should have user accounts, push notifications and an online booking system for classes. Around 8 screens. We prefer React Native. Our budget is $4,500 and we need it live by end of August. We will provide all the content and the API docs.

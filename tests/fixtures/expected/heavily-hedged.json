@@ -1,0 +1,22 @@
+{
+  "_comment": "Expected output for heavily-hedged.txt. Hand-reviewed 2026-12-11 (Phase 7 refresh): no Confirmed finding survives; vague-word noise terms removed.",
+  "findings": [
+    { "label": "unclear", "category": "scope_quantity", "decision_type_id": "size", "quote": "5 pages", "flag": "hedged" },
+    { "label": "unclear", "category": "scope_quantity", "decision_type_id": "size", "quote": "around 5 pages", "flag": null },
+    { "label": "unclear", "category": "date", "decision_type_id": "deadline", "quote": "ASAP", "flag": null },
+    { "label": "unclear", "category": "budget", "decision_type_id": "budget", "quote": "£1,000", "flag": "hedged" },
+    { "label": "unclear", "category": "budget", "decision_type_id": "budget", "quote": "roughly £1,000", "flag": "hedged" },
+    { "label": "unclear", "category": "deliverable", "decision_type_id": "design_direction", "quote": "modern", "flag": "vague_term" },
+    { "label": "unclear", "category": "deliverable", "decision_type_id": "design_direction", "quote": "simple", "flag": "vague_term" },
+    { "label": "unclear", "category": "date", "decision_type_id": "deadline", "quote": "quickly", "flag": "vague_term" },
+    { "label": "missing", "category": null, "decision_type_id": "deliverable", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "features", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "content_owner", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "technology", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "hosting", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "revisions", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "definition_of_done", "quote": null, "flag": null }
+  ],
+  "droppedCount": 0,
+  "truncatedAt": null
+}

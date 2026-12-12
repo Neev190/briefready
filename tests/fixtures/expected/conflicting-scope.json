@@ -1,0 +1,19 @@
+{
+  "_comment": "Expected output for conflicting-scope.txt. Hand-reviewed 2026-12-11 (Phase 7). Conflicting size statements both surface as Confirmed — V2-1 contradiction check territory.",
+  "findings": [
+    { "label": "confirmed", "category": "feature", "decision_type_id": "features", "quote": "online shop", "flag": null },
+    { "label": "confirmed", "category": "scope_quantity", "decision_type_id": "size", "quote": "one-page", "flag": null },
+    { "label": "confirmed", "category": "scope_quantity", "decision_type_id": "size", "quote": "ten sections", "flag": null },
+    { "label": "confirmed", "category": "budget", "decision_type_id": "budget", "quote": "£1,800", "flag": null },
+    { "label": "unclear", "category": "deliverable", "decision_type_id": "design_direction", "quote": "modern", "flag": "vague_term" },
+    { "label": "missing", "category": null, "decision_type_id": "deliverable", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "deadline", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "content_owner", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "technology", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "hosting", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "revisions", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "definition_of_done", "quote": null, "flag": null }
+  ],
+  "droppedCount": 0,
+  "truncatedAt": null
+}

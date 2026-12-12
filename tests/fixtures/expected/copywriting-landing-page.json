@@ -1,0 +1,20 @@
+{
+  "_comment": "Expected output for copywriting-landing-page.txt. Hand-reviewed 2026-12-11 (Phase 7).",
+  "findings": [
+    { "label": "confirmed", "category": "deliverable", "decision_type_id": "deliverable", "quote": "write the copy for", "flag": null },
+    { "label": "unclear", "category": "scope_quantity", "decision_type_id": "size", "quote": "800 words", "flag": "hedged" },
+    { "label": "unclear", "category": "scope_quantity", "decision_type_id": "size", "quote": "About 800 words", "flag": null },
+    { "label": "confirmed", "category": "date", "decision_type_id": "deadline", "quote": "by 20 June", "flag": null },
+    { "label": "confirmed", "category": "budget", "decision_type_id": "budget", "quote": "£600", "flag": null },
+    { "label": "confirmed", "category": "budget", "decision_type_id": "budget", "quote": "budget is £600", "flag": null },
+    { "label": "confirmed", "category": "responsibility", "decision_type_id": "content_owner", "quote": "I will send the brand guidelines", "flag": null },
+    { "label": "confirmed", "category": "feature", "decision_type_id": "design_direction", "quote": "brand guidelines", "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "features", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "technology", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "hosting", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "revisions", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "definition_of_done", "quote": null, "flag": null }
+  ],
+  "droppedCount": 0,
+  "truncatedAt": null
+}

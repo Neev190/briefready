@@ -1,0 +1,5 @@
+{
+  "_comment": "Expected output for too-short.txt. This fixture is 16 characters — below MIN_INPUT_CHARS (20). The engine returns ok:false with error 'tooShort'. No ReviewResult is produced.",
+  "ok": false,
+  "error": "tooShort"
+}

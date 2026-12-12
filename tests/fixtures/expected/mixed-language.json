@@ -1,0 +1,18 @@
+{
+  "_comment": "Expected output for mixed-language.txt. Hand-reviewed 2026-12-11 (Phase 7). English fragments extract; German fragment finds nothing (safe failure).",
+  "findings": [
+    { "label": "confirmed", "category": "deliverable", "decision_type_id": "deliverable", "quote": "need a website", "flag": null },
+    { "label": "confirmed", "category": "date", "decision_type_id": "deadline", "quote": "by end of October", "flag": null },
+    { "label": "confirmed", "category": "budget", "decision_type_id": "budget", "quote": "₹40,000", "flag": null },
+    { "label": "confirmed", "category": "responsibility", "decision_type_id": "content_owner", "quote": "we will provide all the photos", "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "size", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "features", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "design_direction", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "technology", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "hosting", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "revisions", "quote": null, "flag": null },
+    { "label": "missing", "category": null, "decision_type_id": "definition_of_done", "quote": null, "flag": null }
+  ],
+  "droppedCount": 0,
+  "truncatedAt": null
+}

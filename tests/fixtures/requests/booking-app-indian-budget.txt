@@ -1,0 +1,1 @@
+Build an app for our clinic to handle appointment scheduling and user accounts. It should be built with Flutter. Budget INR 60,000 and deadline by 31 August. We will provide the content. It will be hosted on our clinic server.
