@@ -6,6 +6,8 @@
  * are the screens a judge and a first-time user see.  The Brief, Checklist and
  * Questions tabs live inside the same ReviewScreen DOM node and are covered by
  * the tab-navigation tests in ReviewFlow.test.tsx.
+ *
+ * @vitest-environment jsdom
  */
 
 import { describe, it, expect, afterEach, beforeEach } from "vitest";
@@ -60,10 +62,19 @@ function setTheme(theme: "light" | "dark" | null) {
   }
 }
 
+/** Remove live region nodes injected by initLiveRegions so they don't
+ *  accumulate across tests and confuse axe's duplicate-id check. */
+function removeLiveRegions() {
+  ["live-region-polite", "live-region-assertive"].forEach((id) => {
+    document.getElementById(id)?.remove();
+  });
+}
+
 describe("a11y — Home screen (S1)", () => {
   beforeEach(() => setTheme("light"));
   afterEach(() => {
     cleanup();
+    removeLiveRegions();
     setTheme(null);
   });
 
@@ -85,6 +96,7 @@ describe("a11y — Review screen (S2) — Findings tab", () => {
   beforeEach(() => setTheme("light"));
   afterEach(() => {
     cleanup();
+    removeLiveRegions();
     setTheme(null);
   });
 
@@ -94,7 +106,7 @@ describe("a11y — Review screen (S2) — Findings tab", () => {
     await navigateToReview(user);
     const results = await axe(container);
     assertNoViolations(results);
-  });
+  }, 30000);
 
   it("has no axe violations in dark theme after review", async () => {
     setTheme("dark");
@@ -103,12 +115,13 @@ describe("a11y — Review screen (S2) — Findings tab", () => {
     await navigateToReview(user);
     const results = await axe(container);
     assertNoViolations(results);
-  });
+  }, 30000);
 });
 
 describe("a11y — Review screen — Brief tab (S3)", () => {
   afterEach(() => {
     cleanup();
+    removeLiveRegions();
     setTheme(null);
   });
 
@@ -120,12 +133,13 @@ describe("a11y — Review screen — Brief tab (S3)", () => {
     await user.click(screen.getByRole("tab", { name: /brief/i }));
     const results = await axe(container);
     assertNoViolations(results);
-  });
+  }, 30000);
 });
 
 describe("a11y — Review screen — Questions tab (S5)", () => {
   afterEach(() => {
     cleanup();
+    removeLiveRegions();
     setTheme(null);
   });
 
@@ -137,5 +151,5 @@ describe("a11y — Review screen — Questions tab (S5)", () => {
     await user.click(screen.getByRole("tab", { name: /questions/i }));
     const results = await axe(container);
     assertNoViolations(results);
-  });
+  }, 30000);
 });

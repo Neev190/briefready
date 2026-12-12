@@ -47,14 +47,15 @@ const deliverablePatterns: PatternEntry = {
   decision_type_id: "deliverable",
   label: "Deliverable",
   patterns: [
-    // "build a website", "design a logo", "set up an online store"
+    // "build a website", "create me an app", "make us a site", "design a logo"
+    // The optional slot accepts: a/an/our/my/the/me/us/for me/for us/for our
     new RegExp(
-      `\\b(?:build|create|make|design|develop|revamp|redesign|set\\s+up|launch)\\s+(?:an?\\s+|our\\s+|my\\s+|the\\s+)?(?:${PRODUCT_NOUNS}|${DESIGN_NOUNS})\\b`,
+      `\\b(?:build|create|make|design|develop|revamp|redesign|set\\s+up|launch)\\s+(?:(?:me|us)\\s+)?(?:an?\\s+|our\\s+|my\\s+|the\\s+|for\\s+(?:me|us|our)\\s+)?(?:${PRODUCT_NOUNS}|${DESIGN_NOUNS})\\b`,
       "gi"
     ),
-    // "need a website / app / logo"
+    // "need a website / app / logo", "need me a website"
     new RegExp(
-      `\\b(?:need|want|looking\\s+for|require(?:s)?)\\s+(?:an?\\s+|some\\s+)?(?:${PRODUCT_NOUNS}|${DESIGN_NOUNS})\\b`,
+      `\\b(?:need|want|looking\\s+for|require(?:s)?)\\s+(?:(?:me|us)\\s+)?(?:an?\\s+|some\\s+)?(?:${PRODUCT_NOUNS}|${DESIGN_NOUNS})\\b`,
       "gi"
     ),
     // copywriting deliverables: "write the copy for", "sales copy", "blog posts".
@@ -132,9 +133,9 @@ const datePatterns: PatternEntry = {
   decision_type_id: "deadline",
   label: "Deadline",
   patterns: [
-    // "by December", "by end of February", "before March", "by mid-June"
+    // "by December", "by end of February", "by the end of March", "before April", "by mid-June"
     new RegExp(
-      `\\b(?:by|before)\\s+(?:end\\s+of\\s+|mid[-\\s]?)?(?:${MONTHS})\\b`,
+      `\\b(?:by|before)\\s+(?:the\\s+)?(?:end\\s+of\\s+|mid[-\\s]?)?(?:${MONTHS})\\b`,
       "gi"
     ),
     // "by 25 December", "by Dec 25", "by the 15th of March"
