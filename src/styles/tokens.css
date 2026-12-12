@@ -1,0 +1,140 @@
+/* src/styles/tokens.css
+   Design tokens — copied verbatim from DESIGN.md §4.8.
+   DO NOT add raw HEX values anywhere else in the codebase.
+   To change a token: update DESIGN.md first, then update here. */
+
+:root {
+  /* ── Color: light ─────────────────────────────────── */
+  --color-primary: #1B4DB8;
+  --color-primary-hover: #153D93;
+  --color-primary-active: #102F72;
+  --color-primary-subtle: #E4ECFB;
+  --color-on-primary: #FFFFFF;
+  --color-secondary: #0B6E7F;
+  --color-bg: #F6F7F9;
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #EDF0F4;
+  --color-border: #D3D9E1;
+  --color-border-strong: #7A8594;
+  --color-text: #131820;
+  --color-text-muted: #475264;
+  --color-success: #12703A;
+  --color-success-subtle: #E2F4E8;
+  --color-success-border: #8FCBA3;
+  --color-warning: #8A5100;
+  --color-warning-subtle: #FFF1D2;
+  --color-warning-border: #E3B459;
+  --color-error: #B4232C;
+  --color-error-subtle: #FDE8E8;
+  --color-error-border: #E59A9F;
+  --color-focus: #1B4DB8;
+  --color-overlay: rgba(19, 24, 32, 0.55);
+
+  /* ── Shadows ──────────────────────────────────────── */
+  --shadow-sm: 0 1px 2px rgba(19, 24, 32, 0.06);
+  --shadow-md: 0 4px 12px rgba(19, 24, 32, 0.08);
+  --shadow-lg: 0 12px 32px rgba(19, 24, 32, 0.14);
+
+  /* ── Typography ───────────────────────────────────── */
+  --font-ui: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-client: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* ── Spacing ──────────────────────────────────────── */
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  /* ── Radius ───────────────────────────────────────── */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* ── Z-index layers ───────────────────────────────── */
+  --z-base: 0;
+  --z-sticky: 100;
+  --z-dropdown: 200;
+  --z-modal: 300;
+  --z-toast: 400;
+
+  /* ── Motion ───────────────────────────────────────── */
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --duration-slow: 300ms;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* ── Dark mode via system preference ───────────────── */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --color-primary: #8DB0FF;
+    --color-primary-hover: #A9C3FF;
+    --color-primary-active: #C3D5FF;
+    --color-primary-subtle: #1B2A4D;
+    --color-on-primary: #0A1020;
+    --color-secondary: #5CCBDD;
+    --color-bg: #0E1218;
+    --color-surface: #161B23;
+    --color-surface-alt: #1E2530;
+    --color-border: #2C3542;
+    --color-border-strong: #7C8797;
+    --color-text: #E9EDF3;
+    --color-text-muted: #A6B0BE;
+    --color-success: #4FD38A;
+    --color-success-subtle: #12301F;
+    --color-success-border: #2F7A50;
+    --color-warning: #F2B94B;
+    --color-warning-subtle: #33270B;
+    --color-warning-border: #8A6717;
+    --color-error: #FF8A8F;
+    --color-error-subtle: #3A1619;
+    --color-error-border: #9B4247;
+    --color-focus: #8DB0FF;
+    --color-overlay: rgba(0, 0, 0, 0.65);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.40);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.45);
+    --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.55);
+  }
+}
+
+/* ── Dark mode via explicit data-theme attribute ────── */
+:root[data-theme="dark"] {
+  --color-primary: #8DB0FF;
+  --color-primary-hover: #A9C3FF;
+  --color-primary-active: #C3D5FF;
+  --color-primary-subtle: #1B2A4D;
+  --color-on-primary: #0A1020;
+  --color-secondary: #5CCBDD;
+  --color-bg: #0E1218;
+  --color-surface: #161B23;
+  --color-surface-alt: #1E2530;
+  --color-border: #2C3542;
+  --color-border-strong: #7C8797;
+  --color-text: #E9EDF3;
+  --color-text-muted: #A6B0BE;
+  --color-success: #4FD38A;
+  --color-success-subtle: #12301F;
+  --color-success-border: #2F7A50;
+  --color-warning: #F2B94B;
+  --color-warning-subtle: #33270B;
+  --color-warning-border: #8A6717;
+  --color-error: #FF8A8F;
+  --color-error-subtle: #3A1619;
+  --color-error-border: #9B4247;
+  --color-focus: #8DB0FF;
+  --color-overlay: rgba(0, 0, 0, 0.65);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.40);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.55);
+}

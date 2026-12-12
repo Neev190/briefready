@@ -1,0 +1,15 @@
+/* src/styles/fonts.css
+   Self-hosted fonts from @fontsource packages.
+   Only the weights listed in DESIGN.md §3.2 are imported. */
+
+/* Inter — UI font */
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+
+/* Source Serif 4 — client text / quotes */
+@import "@fontsource/source-serif-4/400.css";
+@import "@fontsource/source-serif-4/400-italic.css";
+
+/* JetBrains Mono — counters and code */
+@import "@fontsource/jetbrains-mono/400.css";
