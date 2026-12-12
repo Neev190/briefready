@@ -1,0 +1,120 @@
+.screen {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.topBar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.heading {
+  font-family: var(--font-ui);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0;
+  flex: 1;
+  letter-spacing: -0.015em;
+}
+
+.panels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-5);
+  align-items: start;
+}
+
+/* Stack panels on tablet and below — DESIGN.md §4.4 (md = 768px) */
+@media (max-width: 1023px) {
+  .panels {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Original panel scrolls independently beside the findings on desktop —
+   the client's words stay visible while the user reads findings (F2.4). */
+@media (min-width: 1024px) {
+  .leftPanel {
+    position: sticky;
+    top: 5.5rem; /* navbar height (4.5rem) + breathing space */
+    max-height: calc(100vh - 8rem);
+    overflow-y: auto;
+  }
+}
+
+.rightPanel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.tabNav {
+  display: flex;
+  gap: 0;
+  border-bottom: 2px solid var(--color-border);
+}
+
+.tabBtn {
+  padding: var(--space-2) var(--space-4);
+  font-family: var(--font-ui);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  cursor: pointer;
+  transition: color var(--duration-fast) var(--ease),
+              border-color var(--duration-fast) var(--ease);
+}
+
+.tabBtn:hover {
+  color: var(--color-text);
+}
+
+.tabBtn:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.tabBtn.active {
+  color: var(--color-primary);
+  border-bottom-color: var(--color-primary);
+  font-weight: 600;
+}
+
+.tabPanel {
+  padding: var(--space-4) 0;
+}
+
+.loadingPanel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4) 0;
+}
+
+.skeletonRow {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.fallbackTextarea {
+  width: 100%;
+  min-height: 160px;
+  padding: var(--space-3);
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--color-text);
+  background-color: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  resize: vertical;
+  box-sizing: border-box;
+}

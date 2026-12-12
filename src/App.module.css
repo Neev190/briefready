@@ -1,0 +1,11 @@
+.errorFallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: var(--space-8);
+  background-color: var(--color-bg);
+  font-family: var(--font-ui);
+  color: var(--color-text);
+  text-align: center;
+}

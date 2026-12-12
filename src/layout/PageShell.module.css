@@ -1,0 +1,28 @@
+.shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg);
+}
+
+/* DESIGN.md §4.4: 16px below sm, 24px sm–lg, 32px lg+ */
+.main {
+  flex: 1;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: var(--space-4) var(--space-4);
+  box-sizing: border-box;
+}
+
+@media (min-width: 640px) {
+  .main {
+    padding: var(--space-6) var(--space-6);
+  }
+}
+
+@media (min-width: 1024px) {
+  .main {
+    padding: var(--space-8) var(--space-8);
+  }
+}

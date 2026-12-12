@@ -1,0 +1,86 @@
+/* FindingCard — DESIGN.md §5.4 card type 1.
+   Left border carries status by SHAPE as well as color: solid / dashed / dotted. */
+
+.card {
+  position: relative;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4) var(--space-5);
+  cursor: pointer;
+  transition: border-color var(--duration-fast) var(--ease),
+              box-shadow var(--duration-fast) var(--ease),
+              transform var(--duration-fast) var(--ease),
+              background-color var(--duration-fast) var(--ease);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.card:hover {
+  border-color: var(--color-border-strong);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.card:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.card.selected {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary-subtle);
+  box-shadow: var(--shadow-md);
+}
+
+/* Status left borders — shape cue (§2.5) */
+.confirmed {
+  border-left: 4px solid var(--color-success);
+}
+.unclear {
+  border-left: 4px dashed var(--color-warning);
+}
+.missing {
+  border-left: 4px dotted var(--color-error);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.category {
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  text-transform: capitalize;
+  margin-left: auto;
+}
+
+.quote {
+  font-family: var(--font-client);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--color-text);
+  margin: 0;
+  padding: var(--space-3);
+  background-color: var(--color-surface-alt);
+  border-left: 3px solid var(--color-border-strong);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.nothing {
+  font-family: var(--font-ui);
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+.flagNote {
+  font-family: var(--font-ui);
+  font-size: 0.8125rem;
+  color: var(--color-warning);
+}

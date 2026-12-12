@@ -1,0 +1,134 @@
+.panel {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  height: 100%;
+  overflow-y: auto;
+}
+
+.panelHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-4);
+}
+
+.heading {
+  font-family: var(--font-ui);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin: 0;
+}
+
+/* Mobile show/hide toggle — hidden on desktop */
+.toggleBtn {
+  font-family: var(--font-ui);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-primary);
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.toggleBtn:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+.text {
+  font-family: var(--font-client);
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--color-text);
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 0;
+}
+
+/* Highlight marks — status carried by underline SHAPE (DESIGN.md §2.5) */
+.text mark {
+  border-radius: var(--radius-sm);
+  padding: 1px 2px;
+  transition: background-color var(--duration-fast) var(--ease),
+              box-shadow var(--duration-fast) var(--ease);
+}
+
+.confirmedMark {
+  background-color: var(--color-success-subtle);
+  color: inherit;
+  border-bottom: 2px solid var(--color-success);
+}
+
+.unclearMark {
+  background-color: var(--color-warning-subtle);
+  color: inherit;
+  border-bottom: 2px dashed var(--color-warning);
+}
+
+.confirmedMark .markBtn:hover,
+.unclearMark .markBtn:hover {
+  background-color: var(--color-surface-alt);
+  border-radius: var(--radius-sm);
+}
+
+.text mark.selected {
+  background-color: var(--color-primary-subtle);
+  color: inherit;
+  border-bottom: 2px solid var(--color-primary);
+  outline: 2px solid var(--color-primary);
+  outline-offset: 1px;
+}
+
+/* Truncation divider — marks the unreviewed tail (DESIGN.md §5.5) */
+.notReviewed {
+  margin-top: var(--space-4);
+  padding-top: var(--space-3);
+  border-top: 2px dashed var(--color-border-strong);
+}
+
+.notReviewedLabel {
+  display: block;
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  margin-bottom: var(--space-2);
+}
+
+.unreviewedText {
+  font-family: var(--font-client);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--color-text-muted);
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 0;
+}
+
+/* The interactive button inside the mark */
+.markBtn {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  display: inline;
+}
+
+.markBtn:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 1px;
+  border-radius: var(--radius-sm);
+}

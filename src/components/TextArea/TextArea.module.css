@@ -1,0 +1,95 @@
+/* TextArea.module.css — DESIGN.md §5.2.
+   The request textarea holds the CLIENT'S words: Source Serif 4 at
+   --text-quote metrics. The counter is data: JetBrains Mono (--text-mono).
+   Only token values appear here — no raw hex, no raw rgba shadows. */
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.label {
+  font-family: var(--font-ui);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.textarea {
+  width: 100%;
+  min-height: 15rem;
+  padding: var(--space-3) var(--space-4);
+  font-family: var(--font-client);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  resize: vertical;
+  box-sizing: border-box;
+  transition: border-color var(--duration-fast) var(--ease);
+}
+
+.textarea::placeholder {
+  color: var(--color-text-muted);
+}
+
+.textarea:hover:not(:focus) {
+  border-color: var(--color-text-muted);
+}
+
+.textarea:focus {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+  border-color: var(--color-primary);
+}
+
+.textarea.hasError {
+  border-color: var(--color-error);
+}
+
+.textarea.hasError:focus {
+  outline-color: var(--color-focus);
+}
+
+.footer {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.helper {
+  flex: 1;
+  font-family: var(--font-ui);
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+.counter {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.counterWarn {
+  color: var(--color-warning);
+}
+
+.counterOver {
+  color: var(--color-error);
+}
+
+.error {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  flex-basis: 100%;
+  font-family: var(--font-ui);
+  font-size: 0.875rem;
+  color: var(--color-error);
+}

@@ -1,0 +1,60 @@
+.display {
+  font-family: var(--font-ui);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--color-text);
+  padding: var(--space-2) var(--space-3);
+  border: 1.5px solid transparent;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: border-color var(--duration-fast) var(--ease),
+              background-color var(--duration-fast) var(--ease);
+  min-height: 2.25rem;
+  word-break: break-word;
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.display:hover {
+  border-color: var(--color-border);
+  background-color: var(--color-surface-alt);
+}
+
+.display:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 1px;
+}
+
+/* "To be confirmed" placeholder style */
+.placeholder {
+  color: var(--color-text-muted);
+  font-style: italic;
+  border-color: var(--color-border);
+  border-style: dashed;
+}
+
+.placeholder:hover {
+  border-style: dashed;
+  border-color: var(--color-border-strong);
+}
+
+/* Editing state */
+.input {
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  font-family: var(--font-ui);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  border: 1.5px solid var(--color-focus);
+  border-radius: var(--radius-md);
+  resize: vertical;
+  box-sizing: border-box;
+  box-shadow: 0 0 0 3px rgba(27, 77, 184, 0.15);
+}
+
+.input:focus {
+  outline: none;
+}
